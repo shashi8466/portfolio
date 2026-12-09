@@ -181,10 +181,7 @@ address {
     position: fixed;
     inset: 0 0 auto 0;
     z-index: 50;
-    background: var(--overlay);
-    -webkit-backdrop-filter: saturate(180%) blur(12px);
-    backdrop-filter: saturate(180%) blur(12px);
-    border-bottom: 1px solid var(--border);
+    background: transparent;
     transform: translateY(-100%);
     opacity: 0;
     visibility: hidden;
@@ -208,18 +205,22 @@ address {
 }
 
 .nav-logo {
-    font-weight: 700;
-    font-size: 18px;
-    letter-spacing: -.025em;
-    transition: color .2s;
+    display: inline-flex;
+    border-radius: 50%;
+    transition: transform .2s, box-shadow .2s;
 }
 
-.nav-logo span {
-    color: var(--primary);
+.nav-logo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary);
 }
 
 .nav-logo:hover {
-    color: var(--primary-ink);
+    transform: scale(1.06);
+    box-shadow: 0 0 0 3px var(--primary);
 }
 
 .nav-links {
@@ -620,6 +621,12 @@ body.menu-open .to-top {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
+    align-items: stretch;
+}
+
+.projects>.project {
+    height: 100%;
+    min-width: 0;
 }
 
 .project {
@@ -770,6 +777,11 @@ body.menu-open .to-top {
     width: 6px;
     height: 1px;
     background: var(--primary);
+}
+
+.feat-lead {
+    font-weight: 600;
+    color: var(--text);
 }
 
 .tags {
