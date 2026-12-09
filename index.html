@@ -4,376 +4,748 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edula Shashi Kumar - Full Stack Developer</title>
+    <title>Edula Shashi Kumar — Full Stack Developer | AI Systems &amp; Automation Engineer</title>
     <meta name="description"
-        content="Portfolio of Edula Shashi Kumar, Full Stack Developer and AI Automation Engineer.">
-    <link rel="stylesheet" href="style.css?v=12">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+        content="Edula Shashi Kumar is a Hyderabad-based Full Stack Developer and AI Systems & Automation Engineer with 2+ years of experience building scalable web applications, AI-powered systems and intelligent automation with React.js, Node.js, Python and OpenAI.">
+    <meta name="author" content="Edula Shashi Kumar">
+    <meta name="theme-color" content="#FFFFFF">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Edula Shashi Kumar — Full Stack Developer | AI Systems &amp; Automation Engineer">
+    <meta property="og:description"
+        content="Full Stack Developer building production-ready web applications and AI-powered products.">
+    <meta property="og:image" content="profile-r.png">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366F1'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=24">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('theme') === 'dark') d.classList.add('dark');
+                var a = localStorage.getItem('accent');
+                if (a === 'violet' || a === 'cyan') d.setAttribute('data-accent', a);
+            } catch (e) { }
+        })();
+    </script>
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="nav-content">
-            <a href="#hero" class="logo">Shashi<span> Kumar</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6" />
+        </symbol>
+        <symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m18 15-6-6-6 6" />
+        </symbol>
+        <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 3h6v6" />
+            <path d="M10 14 21 3" />
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+            <circle cx="12" cy="10" r="3" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+        </symbol>
+        <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19h8" />
+            <path d="m4 17 6-6-6-6" />
+        </symbol>
+        <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+            <path d="M16 13H8" />
+            <path d="M16 17H8" />
+            <path d="M10 9H8" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6h16" />
+            <path d="M4 12h16" />
+            <path d="M4 18h16" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+        </symbol>
+        <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+        </symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+        </symbol>
+    </svg>
+
+    <a href="#about" class="skip-link">Skip to content</a>
+
+    <!-- NAVIGATION (appears after the hero) -->
+    <nav class="nav" id="nav" aria-label="Primary">
+        <div class="nav-inner">
+            <a href="#top" class="nav-logo" data-scroll="top" aria-label="Back to top">ESK<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about" data-nav="about">About</a>
+                <a href="#now" data-nav="now">Now</a>
+                <a href="#projects" data-nav="projects">Projects</a>
+                <a href="#experience" data-nav="experience">Experience</a>
+                <a href="#skills" data-nav="skills">Skills</a>
+                <a href="#contact" data-nav="contact">Contact</a>
+                <a href="resume.html" class="nav-resume">
+                    <svg width="14" height="14" aria-hidden="true"><use href="#i-file" /></svg> Resume
+                </a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <svg width="20" height="20" aria-hidden="true"><use href="#i-menu" /></svg>
+            </button>
         </div>
     </nav>
 
-    <header class="hero" id="hero">
-        <div class="hero-inner">
-            <div class="hero-split">
-                <!-- LEFT COLUMN -->
-                <div class="hero-left reveal">
-                    <p class="intro-text">Hi, I'm</p>
-                    <h1>Shashi Kumar</h1>
-                    <p class="subtitle">Full Stack Developer &amp; AI Automation Engineer</p>
-                    <p class="description">I build scalable web applications and AI-powered automation systems that
-                        solve real-world problems.</p>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#now" data-nav="now">Now</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <a href="resume.html" class="mobile-resume">Resume</a>
+    </div>
 
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-right"></i></a>
-                        <a href="#contact" class="btn secondary-btn">Contact Me <i class="far fa-envelope"></i></a>
-                    </div>
-
-                    <p class="section-label">Connect with me</p>
-                    <div class="social-icons">
-                        <a href="https://linkedin.com/" target="_blank" class="social-icon linkedin"
-                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://github.com/" target="_blank" class="social-icon" aria-label="GitHub"><i
-                                class="fab fa-github"></i></a>
-                        <a href="mailto:shashiedula@gmail.com" class="social-icon" aria-label="Email"><i
-                                class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-
-                <!-- RIGHT COLUMN -->
-                <div class="hero-right reveal">
-                    <div class="hero-photo-wrap">
-                        <div class="hero-photo-glow"></div>
-                        <div class="hero-dots"></div>
-                        <img src="profile-r.png" alt="Edula Shashi Kumar" class="hero-photo" />
-                    </div>
-                </div>
+    <!-- HERO -->
+    <header class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <canvas id="globe" class="hero-globe" role="img"
+            aria-label="Interactive globe of site sections. Drag to rotate, click a node to jump to it."></canvas>
+        <div class="hero-content">
+            <div></div>
+            <div class="hero-center">
+                <h1 class="hero-name hero-anim" style="--d:1s"><span>Edula Shashi Kumar</span></h1>
+                <p class="hero-title hero-anim" style="--d:1.5s"><span class="part">Full Stack Developer</span> <span
+                        class="sep" aria-hidden="true">|</span> <span class="part">AI Systems &amp; Automation Engineer</span></p>
+                <p class="hero-tagline hero-anim hero-fade" style="--d:1.8s"><span>React.js&nbsp;·</span>
+                    <span>Node.js&nbsp;·</span> <span>Express.js&nbsp;·</span> <span>Python&nbsp;·</span>
+                    <span>OpenAI&nbsp;·</span> <span>AI&nbsp;Agents&nbsp;·</span> <span>n8n&nbsp;·</span>
+                    <span>REST&nbsp;APIs</span></p>
             </div>
-
-            <!-- STATS BANNER -->
-            <div class="stats-banner reveal">
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-rocket"></i></div>
-                    <div class="stat-info">
-                        <h3>4+</h3>
-                        <p>Production Projects</p>
-                    </div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-users"></i></div>
-                    <div class="stat-info">
-                        <h3>200+</h3>
-                        <p>Users Served</p>
-                    </div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-code"></i></div>
-                    <div class="stat-info">
-                        <h3>1.8+</h3>
-                        <p>Years Experience</p>
-                    </div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
-                    <div class="stat-info">
-                        <h3>40%</h3>
-                        <p>Performance Improvement</p>
-                    </div>
-                </div>
-            </div>
+            <a href="#about" class="hero-scroll hero-fade" style="--d:2.5s" aria-label="Scroll to content">
+                <svg width="28" height="28" aria-hidden="true"><use href="#i-chevron-down" /></svg>
+            </a>
         </div>
     </header>
 
-    <main>
-        <section class="about section" id="about">
-            <div class="container reveal">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <p>
-                        Full Stack Developer with 1.8 years of experience shipping 4+ production-ready web applications
-                        used by 200+ users, improving performance by up to 40%. Skilled in building scalable frontends
-                        with React.js, robust backends with Node.js/Express and Python/Django, and integrating REST APIs
-                        and OpenAI APIs for AI-powered automation.
-                    </p>
-                    <p>
-                        Strong track record in debugging production issues, Agile/Scrum delivery, and end-to-end
-                        deployment. Experienced in data handling, workflow automation, and document processing, and
-                        maintaining structured records with high accuracy.
-                    </p>
+    <main class="main" id="main">
+        <div class="main-glow" aria-hidden="true"></div>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="section-head reveal">
+                <h2>About</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="about reveal">
+                <p class="reveal reveal-sm">I'm a Full Stack Developer specializing in building <span
+                        class="hl">scalable web applications, AI-powered systems, and intelligent automation
+                        solutions.</span></p>
+                <p class="reveal reveal-sm">With 2+ years of experience, I work across the full development lifecycle —
+                    from designing responsive frontends and developing backend architectures to integrating APIs and
+                    deploying production-ready applications.</p>
+                <p class="reveal reveal-sm">I've built and shipped 4+ production applications serving 2,500+ users,
+                    including AI-powered learning platforms and intelligent voice automation systems.</p>
+                <p class="reveal reveal-sm">My expertise lies in <span class="hl">React.js, Node.js, Express.js, Python,
+                        REST APIs, PostgreSQL, OpenAI integrations, AI agents, and workflow automation.</span> I enjoy
+                    connecting technologies to build smarter applications, automate complex processes, and solve
+                    real-world problems.</p>
+                <p class="reveal reveal-sm">I believe great software goes beyond writing code — it's about building
+                    products that are reliable, scalable, and genuinely useful.</p>
+
+                <dl class="stats">
+                    <div class="stat">
+                        <dt>Experience</dt>
+                        <dd>2+ Years</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Production Apps</dt>
+                        <dd>4+</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Users Served</dt>
+                        <dd>2,500+</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>AI Calls Logged</dt>
+                        <dd>1,800+</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- NOW -->
+        <section id="now" class="section">
+            <div class="section-head reveal">
+                <h2>Now</h2>
+                <div class="bar"></div>
+            </div>
+            <ul class="now reveal">
+                <li class="now-item">
+                    <span class="now-tag">building</span>
+                    <span class="now-text">Production web apps and AI-powered products at GigaTech Global
+                        Services</span>
+                </li>
+                <li class="now-item">
+                    <span class="now-tag">sharpening</span>
+                    <span class="now-text">LLM integration, RAG, AI agents and AI voice agents</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section-head reveal">
+                <h2>Projects</h2>
+                <div class="bar"></div>
+            </div>
+
+            <div class="projects">
+                <!-- Prep365 -->
+                <article class="project project--featured reveal">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <div class="project-titles">
+                                <h3>Prep365</h3>
+                                <p class="project-sub">AI-Powered SAT, ACT &amp; AP Test Prep Platform</p>
+                                <span class="project-metric">Used by 700+ students</span>
+                            </div>
+                            <span class="status status--primary">live</span>
+                        </div>
+                        <div class="project-story">
+                            <div>
+                                <span class="label">Problem</span>
+                                <p>Students preparing for SAT, ACT, and AP examinations need a centralized platform for
+                                    adaptive practice, personalized learning, progress tracking, and effective
+                                    preparation.</p>
+                            </div>
+                            <div>
+                                <span class="label">Solution</span>
+                                <p>Built and launched a full-stack AI-powered examination platform with separate
+                                    applications for students, parents, tutors, and administrators.</p>
+                            </div>
+                            <div>
+                                <span class="label">Key Features</span>
+                                <ul class="features">
+                                    <li>Adaptive Digital SAT examination engine</li>
+                                    <li>Full-length ACT exams and AP courses across 11 subjects</li>
+                                    <li>24/7 AI Tutor</li>
+                                    <li>Automatic weakness detection and personalized study plans</li>
+                                    <li>Performance analytics and downloadable PDF reports</li>
+                                    <li>Parent/student email and SMS notifications</li>
+                                    <li>AI calling integration for student engagement</li>
+                                    <li>Exam security, attempt locking, and role-based access</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <span class="label">Key Learning</span>
+                                <p>Designing role-based access across four distinct user types, and keeping exam
+                                    integrity, analytics, and notifications consistent as the platform grew.</p>
+                            </div>
+                        </div>
+                        <ul class="tags" aria-label="Technology stack">
+                            <li>React.js</li>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>Supabase</li>
+                            <li>PostgreSQL</li>
+                            <li>Vercel</li>
+                            <li>AI APIs</li>
+                            <li>Telnyx SMS</li>
+                            <li>SMTP</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://prep365.ai/" target="_blank" rel="noopener noreferrer" class="link-live">
+                            <svg width="14" height="14" aria-hidden="true"><use href="#i-external" /></svg> Live
+                            <span class="sr-only">— Prep365 (opens in a new tab)</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- AI Calling Platform -->
+                <article class="project reveal">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <div class="project-titles">
+                                <h3>AI Calling Platform</h3>
+                                <p class="project-sub">AI Voice Outreach &amp; Admissions CRM</p>
+                                <span class="project-metric">1,800+ calls logged across 500+ leads</span>
+                            </div>
+                            <span class="status">live</span>
+                        </div>
+                        <div class="project-story">
+                            <div>
+                                <span class="label">Problem</span>
+                                <p>Educational institutions need an efficient way to contact students, qualify leads,
+                                    follow up with inactive students, and schedule consultations without relying
+                                    entirely on manual calling.</p>
+                            </div>
+                            <div>
+                                <span class="label">Solution</span>
+                                <p>Developed a full-stack AI calling platform that enables LLM-powered live phone
+                                    conversations with students and parents.</p>
+                            </div>
+                            <div>
+                                <span class="label">Key Features</span>
+                                <ul class="features">
+                                    <li>AI-powered live voice conversations</li>
+                                    <li>Campaign management with 17 call scripts</li>
+                                    <li>Bulk calling and queue-based processing</li>
+                                    <li>Duplicate-call prevention and live status updates</li>
+                                    <li>AI call summaries and transcripts</li>
+                                    <li>Sentiment analysis and lead scoring</li>
+                                    <li>Real-time lead pipeline dashboard</li>
+                                    <li>Google Sheets and Calendar integration</li>
+                                    <li>Live video meeting integration</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <span class="label">Key Learning</span>
+                                <p>Coordinating real-time voice, telephony, and LLM services together, and using
+                                    queue-based processing to keep bulk campaigns reliable.</p>
+                            </div>
+                        </div>
+                        <ul class="tags" aria-label="Technology stack">
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>Supabase</li>
+                            <li>PostgreSQL</li>
+                            <li>OpenAI LLM</li>
+                            <li>Telnyx Voice</li>
+                            <li>LiveKit</li>
+                            <li>JavaScript</li>
+                            <li>Render</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://aicalling-xfyr.onrender.com/" target="_blank" rel="noopener noreferrer"
+                            class="link-live">
+                            <svg width="14" height="14" aria-hidden="true"><use href="#i-external" /></svg> Live
+                            <span class="sr-only">— AI Calling Platform (opens in a new tab)</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- How2Apply -->
+                <article class="project reveal">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <div class="project-titles">
+                                <h3>How2Apply</h3>
+                                <p class="project-sub">Online Application Assistance Platform</p>
+                                <span class="project-metric">100+ users · 40% fewer errors · 35% faster loads</span>
+                            </div>
+                            <span class="status">live</span>
+                        </div>
+                        <div class="project-story">
+                            <div>
+                                <span class="label">Problem</span>
+                                <p>Users need a simple and reliable platform to complete online applications without
+                                    confusion, unnecessary errors, or complicated workflows.</p>
+                            </div>
+                            <div>
+                                <span class="label">Solution</span>
+                                <p>Architected and developed a full-stack application assistance platform with OTP
+                                    authentication and secure UPI payments.</p>
+                            </div>
+                            <div>
+                                <span class="label">Key Features</span>
+                                <ul class="features">
+                                    <li>Responsive React.js interface</li>
+                                    <li>OTP-based authentication</li>
+                                    <li>Secure UPI payment integration</li>
+                                    <li>Optimized frontend architecture</li>
+                                    <li>Simplified user application workflows</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <span class="label">Key Learning</span>
+                                <p>Simplifying workflows directly reduces user errors, and frontend optimization has a
+                                    measurable effect on page load speed.</p>
+                            </div>
+                        </div>
+                        <ul class="tags" aria-label="Technology stack">
+                            <li>React.js</li>
+                            <li>Node.js</li>
+                            <li>Vite</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://how2apply.net/" target="_blank" rel="noopener noreferrer" class="link-live">
+                            <svg width="14" height="14" aria-hidden="true"><use href="#i-external" /></svg> Live
+                            <span class="sr-only">— How2Apply (opens in a new tab)</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sporting Ethos -->
+                <article class="project reveal">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <div class="project-titles">
+                                <h3>Sporting Ethos</h3>
+                                <p class="project-sub">AI Healthcare Platform</p>
+                                <span class="project-metric">Hackathon Project · Finalist</span>
+                            </div>
+                            <span class="status status--accent">finalist</span>
+                        </div>
+                        <div class="project-story">
+                            <div>
+                                <span class="label">Overview</span>
+                                <p>An AI-focused healthcare platform developed as part of a hackathon project, selected
+                                    as a finalist.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section">
+            <div class="section-head reveal">
+                <h2>Experience</h2>
+                <div class="bar"></div>
+            </div>
+
+            <ol class="timeline">
+                <li class="job reveal">
+                    <span class="job-dot" aria-hidden="true"></span>
+                    <div class="job-head">
+                        <div>
+                            <h3>Full Stack Developer <span class="at">@ GigaTech Global Services</span></h3>
+                            <p class="job-loc">Hyderabad, India</p>
+                        </div>
+                        <span class="date-pill">Mar 2025 – Present</span>
+                    </div>
+                    <ol class="points">
+                        <li><span class="num" aria-hidden="true">01</span><span>Designed, built, and shipped 4+
+                                production-ready web applications.</span></li>
+                        <li><span class="num" aria-hidden="true">02</span><span>Developed scalable RESTful APIs using
+                                Node.js and Express.js.</span></li>
+                        <li><span class="num" aria-hidden="true">03</span><span>Optimized database queries and reduced
+                                backend response time by 30%.</span></li>
+                        <li><span class="num" aria-hidden="true">04</span><span>Resolved 20+ production issues through
+                                systematic debugging.</span></li>
+                        <li><span class="num" aria-hidden="true">05</span><span>Improved application stability by
+                                40%.</span></li>
+                        <li><span class="num" aria-hidden="true">06</span><span>Reduced defects through code reviews and
+                                clean coding practices.</span></li>
+                        <li><span class="num" aria-hidden="true">07</span><span>Owned features end to end across the
+                                software development lifecycle.</span></li>
+                        <li><span class="num" aria-hidden="true">08</span><span>Used GitHub Copilot, Cursor, and ChatGPT
+                                to accelerate development and debugging.</span></li>
+                    </ol>
+                </li>
+                <li class="job reveal">
+                    <span class="job-dot" aria-hidden="true"></span>
+                    <div class="job-head">
+                        <div>
+                            <h3>Full Stack Developer Intern <span class="at">@ PANTECH.AI</span></h3>
+                        </div>
+                        <span class="date-pill">Nov 2024 – Feb 2025</span>
+                    </div>
+                    <ol class="points">
+                        <li><span class="num" aria-hidden="true">01</span><span>Built frontend and backend modules using
+                                Python, Django, JavaScript, and MySQL.</span></li>
+                        <li><span class="num" aria-hidden="true">02</span><span>Improved system performance by
+                                25%.</span></li>
+                        <li><span class="num" aria-hidden="true">03</span><span>Debugged and resolved 15+
+                                issues.</span></li>
+                        <li><span class="num" aria-hidden="true">04</span><span>Applied MVC architecture and coding
+                                standards.</span></li>
+                    </ol>
+                </li>
+            </ol>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <div class="section-head reveal">
+                <h2>Skills</h2>
+                <div class="bar"></div>
+            </div>
+
+            <div class="skills reveal">
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Languages</h3>
+                    <ul class="pills">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>C</li>
+                        <li>SQL</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Frontend</h3>
+                    <ul class="pills">
+                        <li>React.js</li>
+                        <li>JavaScript ES6+</li>
+                        <li>Bootstrap</li>
+                        <li>jQuery</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Backend</h3>
+                    <ul class="pills">
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>REST APIs</li>
+                        <li>MVC Architecture</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> AI &amp; LLM</h3>
+                    <ul class="pills">
+                        <li>OpenAI API Integration</li>
+                        <li>LLMs</li>
+                        <li>RAG</li>
+                        <li>Prompt Engineering</li>
+                        <li>AI Agents</li>
+                        <li>AI Voice Agents</li>
+                        <li>AI Automation</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Databases</h3>
+                    <ul class="pills">
+                        <li>PostgreSQL</li>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                        <li>Supabase</li>
+                        <li>Firebase</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Integrations
+                        &amp; Deployment</h3>
+                    <ul class="pills">
+                        <li>Telnyx</li>
+                        <li>Twilio</li>
+                        <li>LiveKit</li>
+                        <li>SMTP</li>
+                        <li>Google Sheets API</li>
+                        <li>Google Calendar API</li>
+                        <li>n8n</li>
+                        <li>Web Scraping</li>
+                        <li>Vercel</li>
+                        <li>Netlify</li>
+                        <li>Render</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3><svg width="16" height="16" aria-hidden="true"><use href="#i-terminal" /></svg> Developer Tools
+                    </h3>
+                    <ul class="pills">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>GitHub Copilot</li>
+                        <li>Cursor</li>
+                        <li>ChatGPT</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <section class="skills section bg-light" id="skills">
-            <div class="container reveal">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Frontend</h3>
-                        <div class="tags">
-                            <span><i class="devicon-react-original colored"></i> React.js</span>
-                            <span><i class="devicon-javascript-plain colored"></i> JavaScript (ES6+)</span>
-                            <span><i class="devicon-html5-plain colored"></i> HTML5</span>
-                            <span><i class="devicon-css3-plain colored"></i> CSS3</span>
-                            <span><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
-                            <span><i class="devicon-jquery-plain colored"></i> jQuery</span>
-                            <span><i class="fas fa-laptop-code"></i> Responsive Design</span>
-                        </div>
+        <!-- ENGINEERING PRINCIPLES -->
+        <section id="principles" class="section">
+            <div class="section-head reveal">
+                <h2>Engineering Principles</h2>
+                <div class="bar"></div>
+            </div>
+            <ol class="principles">
+                <li class="reveal">
+                    <span class="num" aria-hidden="true">01</span>
+                    <div>
+                        <h3>Problem Solving</h3>
+                        <p>I focus on understanding the actual problem before choosing the technology or
+                            implementation.</p>
                     </div>
-                    <div class="skill-category">
-                        <h3>Backend</h3>
-                        <div class="tags">
-                            <span><i class="devicon-nodejs-plain colored"></i> Node.js</span>
-                            <span><i class="devicon-express-original"></i> Express.js</span>
-                            <span><i class="devicon-python-plain colored"></i> Python</span>
-                            <span><i class="devicon-django-plain colored"></i> Django</span>
-                            <span><i class="fas fa-network-wired"></i> REST APIs</span>
-                            <span><i class="fas fa-sitemap"></i> MVC Architecture</span>
-                        </div>
+                </li>
+                <li class="reveal">
+                    <span class="num" aria-hidden="true">02</span>
+                    <div>
+                        <h3>Clean Code</h3>
+                        <p>I believe maintainable, readable, and structured code is essential for long-term software
+                            development.</p>
                     </div>
-                    <div class="skill-category">
-                        <h3>Databases & Deployment</h3>
-                        <div class="tags">
-                            <span><i class="devicon-mysql-plain colored"></i> MySQL</span>
-                            <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
-                            <span><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
-                            <span><i class="devicon-firebase-plain colored"></i> Firebase</span>
-                            <span><i class="devicon-supabase-plain colored"></i> Supabase</span>
-                            <span><i class="fas fa-cloud"></i> Render</span>
-                            <span><i class="devicon-vercel-original"></i> Vercel</span>
-                            <span><i class="devicon-netlify-plain colored"></i> Netlify</span>
-                        </div>
+                </li>
+                <li class="reveal">
+                    <span class="num" aria-hidden="true">03</span>
+                    <div>
+                        <h3>Scalability</h3>
+                        <p>I build applications with architecture that supports future improvements and growing user
+                            requirements.</p>
                     </div>
-                    <div class="skill-category">
-                        <h3>AI & Automation</h3>
-                        <div class="tags">
-                            <span><i class="fas fa-brain"></i> OpenAI APIs</span>
-                            <span><i class="fas fa-share-alt"></i> n8n</span>
-                            <span><i class="fas fa-project-diagram"></i> AgenticFlow</span>
-                            <span><i class="fas fa-spider"></i> Web Scraping</span>
-                            <span><i class="fas fa-cogs"></i> Workflow Automation</span>
-                        </div>
+                </li>
+                <li class="reveal">
+                    <span class="num" aria-hidden="true">04</span>
+                    <div>
+                        <h3>Automation</h3>
+                        <p>I enjoy using AI, APIs, and automation to simplify repetitive workflows and improve
+                            productivity.</p>
                     </div>
-                    <div class="skill-category">
-                        <h3>Tools & Operations</h3>
-                        <div class="tags">
-                            <span><i class="devicon-git-plain colored"></i> Git</span>
-                            <span><i class="devicon-github-original"></i> GitHub</span>
-                            <span><i class="devicon-vscode-plain colored"></i> VS Code</span>
-                            <span><i class="fas fa-sync"></i> Agile/Scrum</span>
-                            <span><i class="fas fa-database"></i> Data Handling</span>
-                        </div>
+                </li>
+                <li class="reveal">
+                    <span class="num" aria-hidden="true">05</span>
+                    <div>
+                        <h3>Continuous Learning</h3>
+                        <p>I continuously explore modern development technologies and AI tools to improve my
+                            engineering skills.</p>
                     </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+            <div class="section-head reveal">
+                <h2>Education</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="rows reveal">
+                <div class="row">
+                    <div>
+                        <h3>B.E. Electronics &amp; Communication Engineering</h3>
+                        <p class="row-sub">Matrusri Engineering College, Hyderabad</p>
+                        <p class="row-meta">2020 – 2024</p>
+                    </div>
+                    <span class="row-aside">CGPA 8.07</span>
                 </div>
             </div>
         </section>
 
-        <section class="experience section" id="experience">
-            <div class="container reveal">
-                <h2 class="section-title">Experience</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h3>Full Stack Developer</h3>
-                            <p class="company">GigaTech Global Services <span>| Mar 2025 – Present</span></p>
-                            <ul>
-                                <li>Delivered 3+ full-stack web applications using React.js, Node.js, and REST APIs,
-                                    improving performance by 30%.</li>
-                                <li>Developed RESTful APIs using Node.js and Express.js, reducing backend response time
-                                    by 30%.</li>
-                                <li>Resolved 20+ production issues through systematic debugging, improving application
-                                    stability by 40%.</li>
-                                <li>Delivered features 25% faster by improving Agile/Scrum sprint coordination and
-                                    reducing dependency blockers.</li>
-                                <li>Reduced defects by 30% through rigorous code reviews and enforcing best coding
-                                    practices.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h3>Full Stack Developer Intern</h3>
-                            <p class="company">PANTECH.AI <span>| Nov 2024 – Feb 2025</span></p>
-                            <ul>
-                                <li>Built backend and frontend modules using Python, Django, JavaScript, and MySQL,
-                                    improving system performance by 25%.</li>
-                                <li>Debugged and resolved 15+ issues, reducing application load time by 20% and
-                                    improving reliability.</li>
-                                <li>Applied MVC architecture and coding standards, improving maintainability and
-                                    scalability.</li>
-                                <li>Enhanced live applications through performance optimization and responsive UI
-                                    improvements.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+        <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+        <section id="certifications" class="section">
+            <div class="section-head reveal">
+                <h2>Certifications &amp; Achievements</h2>
+                <div class="bar"></div>
             </div>
+            <ul class="rows reveal">
+                <li class="row">
+                    <h3>Claude AI Certification</h3><span class="row-aside">Anthropic</span>
+                </li>
+                <li class="row">
+                    <h3>Oracle Generative AI</h3><span class="row-aside">Oracle</span>
+                </li>
+                <li class="row">
+                    <h3>Full Stack Developer</h3><span class="row-aside">10000 Coders</span>
+                </li>
+                <li class="row">
+                    <h3>Python</h3><span class="row-aside">HackerRank &amp; Cisco</span>
+                </li>
+                <li class="row">
+                    <h3>HTML, CSS &amp; JavaScript</h3><span class="row-aside">Great Learning</span>
+                </li>
+                <li class="row">
+                    <h3>Hackathon Finalist — Sporting Ethos AI Healthcare Platform</h3><span
+                        class="row-aside">Achievement</span>
+                </li>
+                <li class="row">
+                    <h3>Scored 80+ percentile in National Qualifier Test (NQT)</h3><span
+                        class="row-aside">Achievement</span>
+                </li>
+            </ul>
         </section>
 
-        <section class="projects section bg-light" id="projects">
-            <div class="container reveal">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>How2Apply - Online Assistance Platform</h3>
-                            <a href="https://how2apply.net/" target="_blank" class="project-link">how2apply.net</a>
-                            <ul>
-                                <li>Architected full-stack application (React.js + Node.js + Vite) used by 100+ users,
-                                    reducing user errors by 40%.</li>
-                                <li>Integrated OTP authentication, step-by-step workflows, and secure UPI payment system
-                                    handling 100+ transactions.</li>
-                                <li>Improved page load speed by 35% through frontend optimization.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>AiPrep365 - AI-Powered Learning</h3>
-                            <a href="https://aiprep365.com/" target="_blank" class="project-link">aiprep365.com</a>
-                            <ul>
-                                <li>Architected platform supporting 100+ users with real-time personalized responses.
-                                </li>
-                                <li>Integrated OpenAI APIs, reducing response time by 35% and improving answer accuracy.
-                                </li>
-                                <li>Implemented quiz evaluation, AI explanations, and structured course workflows.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>SR Vibe Studio – Web Development Agency</h3>
-                            <a href="https://srvibestudio.online/" target="_blank"
-                                class="project-link">srvibestudio.online</a>
-                            <ul>
-                                <li>Developed a professional web development agency website showcasing services and
-                                    portfolio.</li>
-                                <li>Built responsive, user-friendly interfaces optimized for all devices.</li>
-                                <li>Created lead generation pages and SEO-focused content to improve visibility.</li>
-                                <li>Enhanced branding, customer engagement, and business growth through a scalable web
-                                    platform.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>AI Admissions Calling Agent</h3>
-                            <p class="project-link">Test Prep Pundits</p>
-                            <ul>
-                                <li>Built an AI-powered calling agent using Node.js, OpenAI, Twilio, MongoDB Atlas, and
-                                    Supabase.</li>
-                                <li>Automated lead qualification, outbound calling, meeting scheduling, and emails.</li>
-                                <li>Integrated Google Sheets and Calendar for lead management and consultation booking.
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>Business Listing & Community Platform</h3>
-                            <ul>
-                                <li>Engineered platform with role-based access control, reducing support queries by 40%.
-                                </li>
-                                <li>Built user workflows for business approvals, reviews, and content management.</li>
-                                <li>Implemented secure authentication, data handling, and optimized responsive UI.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <h3>AI & Automation Systems</h3>
-                            <ul>
-                                <li>Developed multi-agent automation system integrating web scraping, email, and content
-                                    generation using n8n.</li>
-                                <li>Engineered web scraper processing 500+ data entries daily with automated delivery.
-                                </li>
-                                <li>Automated social media content generation pipeline using n8n, OpenAI APIs, and
-                                    Google Sheets.</li>
-                            </ul>
-                        </div>
-                    </div>
+        <!-- CONTACT -->
+        <section id="contact" class="contact">
+            <div class="contact-head reveal">
+                <h2>Let's Build Something Together.</h2>
+                <p>Have an interesting project, collaboration opportunity, or developer role? I'd love to connect and
+                    discuss how I can contribute.</p>
+            </div>
+            <div class="contact-actions reveal">
+                <a href="mailto:shashiedula@gmail.com" class="btn-primary">
+                    <svg width="16" height="16" aria-hidden="true"><use href="#i-mail" /></svg> Send an Email
+                </a>
+                <div class="contact-icons">
+                    <a href="https://github.com/shashi8466" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub (opens in a new tab)">
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-github" /></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/edula-shashikumar-365307282/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                    </a>
+                    <a href="resume.html" class="contact-resume">Resume</a>
                 </div>
             </div>
-        </section>
-
-        <section class="misc section" id="misc">
-            <div class="container reveal">
-                <div class="misc-grid">
-                    <div class="education">
-                        <h2 class="section-title">Education</h2>
-                        <div class="card">
-                            <h3>B.E. in Electronics & Communication Engineering</h3>
-                            <p>Matrusri Engineering College, Hyderabad</p>
-                            <p class="date">2020 – 2024 | CGPA: 8.07</p>
-                        </div>
-                    </div>
-                    <div class="certifications">
-                        <h2 class="section-title">Certifications</h2>
-                        <div class="card">
-                            <ul>
-                                <li>HTML, CSS & JavaScript — Great Learning Academy</li>
-                                <li>Python — HackerRank & Cisco</li>
-                                <li>Oracle Generative AI Certification — Oracle</li>
-                                <li>Claude AI Certification — Anthropic</li>
-                                <li>Full Stack Developer Certification — 10000 Coders</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="achievements">
-                        <h2 class="section-title">Achievements</h2>
-                        <div class="card">
-                            <ul>
-                                <li>Scored 80+ percentile in National Qualifier Test (NQT) — quantitative, reasoning &
-                                    coding.</li>
-                                <li>Built and deployed 4+ real-world applications actively used by 100+ users.</li>
-                                <li>Improved application performance by up to 40% across multiple production
-                                    deployments.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <address class="contact-info reveal">
+                <a href="mailto:shashiedula@gmail.com"><svg width="14" height="14" aria-hidden="true"><use href="#i-mail" /></svg> shashiedula@gmail.com</a>
+                <a href="tel:+918466924574"><svg width="14" height="14" aria-hidden="true"><use href="#i-phone" /></svg> +91 8466924574</a>
+                <span><svg width="14" height="14" aria-hidden="true"><use href="#i-pin" /></svg> Hyderabad, India</span>
+            </address>
         </section>
     </main>
 
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-title-wrapper">
-                <h2>Let's Connect</h2>
-            </div>
-            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
-            </p>
-            <div class="contact-info">
-                <a href="mailto:shashiedula@gmail.com" class="contact-box"><i class="fas fa-envelope"></i> shashiedula@gmail.com</a>
-                <a href="tel:+918466924574" class="contact-box"><i class="fas fa-phone"></i> +91 8466924574</a>
-                <span class="contact-box"><i class="fas fa-map-marker-alt"></i> Hyderabad, India</span>
-            </div>
-            <div class="social-footer">
-                <a href="https://linkedin.com/" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <span class="divider"></span>
-                <a href="https://github.com/" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-            <p class="copyright">&copy; 2025 Edula Shashi Kumar. All rights reserved.</p>
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>© <span id="year">2026</span> Edula Shashi Kumar. <em>All rights reserved.</em></p>
+            <p><em>Designed &amp; built by</em> <strong>Edula Shashi Kumar</strong></p>
         </div>
     </footer>
 
-    <script src="script.js?v=3"></script>
+    <button class="to-top" id="to-top" aria-label="Back to top">
+        <svg width="18" height="18" aria-hidden="true"><use href="#i-chevron-up" /></svg>
+    </button>
+
+    <div class="theme-dock" role="group" aria-label="Appearance">
+        <button class="swatch" data-accent-btn="indigo" style="--sw:#6366F1" aria-label="Indigo accent"></button>
+        <button class="swatch" data-accent-btn="violet" style="--sw:#8B5CF6" aria-label="Violet accent"></button>
+        <button class="swatch" data-accent-btn="cyan" style="--sw:#06B6D4" aria-label="Cyan accent"></button>
+        <span class="dock-divider" aria-hidden="true"></span>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme">
+            <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js?v=21" defer></script>
+    <script src="globe.js?v=3" defer></script>
 </body>
 
 </html>
